@@ -8,7 +8,9 @@ import { pageHeader } from '../ui.js';
 export function revenueChart(meses, { compact = false } = {}) {
   const max = Math.max(1, ...meses.map((m) => Number(m.previsto)));
   const pct = (v) => `${(Number(v) / max) * 100}%`;
-  return `<div class="chart ${compact ? 'chart-compact' : ''}">
+  // Com muitos meses os valores não cabem acima das barras no celular (ver app.css).
+  const denso = meses.length > 6;
+  return `<div class="chart ${compact ? 'chart-compact' : ''} ${denso ? 'chart-dense' : ''}">
     <div class="chart-bars">
       ${meses.map((m) => {
         const titulo = `${capital(mesNome(m.mes))} ${m.ano}: recebido ${money(m.recebido)}, aguardando ${money(m.aguardando)}, em aberto ${money(m.pendente)}`;
