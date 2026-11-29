@@ -107,7 +107,7 @@ projeto ficam em [EQUIPES.md](EQUIPES.md).
 |---|---|
 | Antônio Neves Aguiar Neto | [@Neeveszr](https://github.com/Neeveszr) |
 | Marcus Mikael Rodrigues Vieira | [@MarcusMikael](https://github.com/MarcusMikael) |
-| Marcos André dos Santos Soares | _a preencher_ |
+| Marcos André dos Santos Soares |[@AndreSoares05](https://github.com/AndreSoares05) |
 | João Pedro Lima Barbosa | _a preencher_ |
 
 ## Licença
